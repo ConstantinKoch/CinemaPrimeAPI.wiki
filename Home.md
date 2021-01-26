@@ -15,9 +15,9 @@ Zusätzlich soll die Möglichkeit bestehen, uns zu kontaktieren und auf Google m
 # Das Frontend
 Unser Frontend wird mit der JavaScript-Bibliothek React erstellt und ist in Type-/Javascript, CSS und HTML geschrieben.
 Der Großteil unserer Webseiten ist bereits fertiggestellt, das beinhaltet die Filmübersicht, bei der, dank der Verbindung zu der entsprechenden Datenbank im Backend, eine dynamische Auswahl aller aktuell im Kino laufenden Filme, sowie einer kurzen Beschreibung angezeigt wird.
-Wird einer dieser Filme ausgewählt, wird man auf eine, diesem Film gewidmete, Seite weitergeleitet, auf der eine genauere Zusammenfassung des Films, sowie ein Trailer (momentan nur der YouTube-Link zu dem Trailer) Zu finden sind.
+Wird einer dieser Filme ausgewählt, wird man auf eine, diesem Film gewidmete, Seite weitergeleitet, auf der eine genauere Zusammenfassung des Films, sowie ein Trailer (momentan nur der YouTube-Link zu dem Trailer) zu finden sind.
 Diese Seite bietet außerdem die Schnittstelle zu dem Bezahlvorgang (der momentan noch nicht implementiert wurde), da hier der Zeitpunkt der gewünschten Vorstellung ausgewählt wird, woraufhin man zu der Sitzplatzauswahl weitergeleitet werden soll.
-Zusätzlich wurde bereits eine Landingpage eingebaut und eine EMail-Adresse für das Kino erstellt, die die Nachrichten bekommt, die auf der Contact-page eingegeben werden können.
+Zusätzlich wurde bereits eine Landingpage eingebaut und eine EMail-Adresse für das Kino erstellt, die die Nachrichten bekommt, die auf der Contactpage eingegeben werden können.
 
 # Das Backend
 Das Backend wird mit Javascript Springboot erstellt und fast ausschließlich in Java geschrieben.

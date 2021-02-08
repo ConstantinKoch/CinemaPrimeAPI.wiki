@@ -29,4 +29,4 @@ Der Großteil des Buchungsprozesses ist bereits implementiert, so steht bereits 
 Ein Großteil der Klassen, die hier verwendet wurden, wurden auf eine eigene Datenbank ausgelagert, die mit dem Backend verbunden ist.
 Die Logik für einen Login und einen Benutzer, sowohl Kunde, als auch Admin, wurde ebenfalls bereits implementiert.
 Das Backend wurde zum Großteil bereits mit dem Frontend verbunden, was momentan noch fehlt ist das Buchungssystem im Frontend und die Anbindung an dieses. 
-Außerdem muss das Backend noch auf Dockercontainer ausgelagert werden.
+Zusätzlich wurde mit GitHub Pages und Netlify versucht, die Webseite online zugänglich zu machen, was Größtenteils funktioniert, allerdings funktioniert die Anbindung an das Backend noch nicht komplett, weshalb die Filme noch nicht angezeigt werden können.

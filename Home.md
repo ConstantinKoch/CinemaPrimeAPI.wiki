@@ -19,6 +19,7 @@ Wird einer dieser Filme ausgewählt, wird man auf eine, diesem Film gewidmete, S
 Diese Seite bietet außerdem die Schnittstelle zu dem Bezahlvorgang (der momentan noch nicht implementiert wurde), da hier der Zeitpunkt der gewünschten Vorstellung ausgewählt wird, woraufhin man zu der Sitzplatzauswahl weitergeleitet werden soll.
 Zusätzlich wurde bereits eine Landingpage eingebaut und eine EMail-Adresse für das Kino erstellt, die die Nachrichten bekommen soll, die auf der Contactpage eingegeben werden können. Es wurden zusätzlich die Reiter Informationen und Registrieren in die Nav Bar eingebaut und die entsprechenden Seiten mit den passenden Funktionen gefüllt, so findet man auf der Informationsseite aktuelle Informationen wie Corona-News und Öffnungszeiten, auf der Kontaktseite findet man eine Karte mit dem Standort des Kinos, sowie die Möglichkeit Nachrichten an Cinema Prime zu schicken, die bis jetzt allerdings noch nicht fertig gestellt wurden.
 Auf der Registrieren-Seite kann man bereits alle notwendigen Informationen eingeben und es wird darauf geachtet, dass beide Passwörter gleich sind, allerdings kann noch kein Account erstellt werden.
+Mit dem AGB-Generator wurden Beispiel-AGBs für CinemaPrime erstellt und es wurde ein Impressum, ein Newsletter-abbonieren-Button, sowie FAQs erstellt, die auf jeder Seite zur Verfügung stehen.
 
 
 # Das Backend
